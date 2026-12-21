@@ -1,0 +1,15 @@
+<div class="grid grid-rows-none lg:grid-rows-2 grid-cols-1 lg:grid-rows-1 lg:grid-cols-10 gap-0 justify-stretch">
+
+  {# TEXT + CTA #}
+  <div class="row-start-1 col-start-1 lg:row-span-full lg:col-start-1 lg:col-span-5 pt-5 pb-8 px-5 lg:px-0 lg:py-0 my-auto">
+    {{ items }}
+  </div>
+
+  {# IMAGE #}
+  <div class="row-start-2 lg:row-start-1 col-start-1 lg:row-span-full lg:col-span-5 lg:col-end-11 w-full lg:w-full grid grid-rows-1">
+    <figure class="row-start-1 col-start-1 child-object-cover h-full overflow-hidden rounded-lg">
+      {{ image }}
+    </figure>
+
+  </div>
+</div>

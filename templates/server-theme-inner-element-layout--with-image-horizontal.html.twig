@@ -1,0 +1,18 @@
+{% import '@server_theme/templates/server-theme-inner-element-layout--with-image-horizontal-base.html.twig' as base %}
+
+<div class="{{ base.getLayoutWrapperClasses(variant, img_pos) }}">
+  <div class="{{ base.getImageWrapperClasses(variant) }}">
+  {% if url %}
+    <a href="{{ url }}">
+  {% endif %}
+    <figure class="{{ base.getFigureClasses(variant) }}">
+        {{ image }}
+    </figure>
+  {% if url %}
+    </a>
+  {% endif %}
+  </div>
+  <div class="{{ base.getItemsWrapperClasses(variant) }}">
+  {{ items }}
+  </div>
+</div>

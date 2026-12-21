@@ -1,0 +1,11 @@
+{% set classes = [
+  'flex',
+  reverse_mobile ? 'flex-col-reverse' : 'flex-col',
+  'md:flex-row',
+  'gap-x-8',
+  'gap-y-8',
+] | join(' ') | trim %}
+
+<div class="{{ classes }}">
+  {{ items }}
+</div>

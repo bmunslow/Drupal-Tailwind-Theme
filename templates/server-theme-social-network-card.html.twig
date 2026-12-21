@@ -1,0 +1,17 @@
+{% set networks = ['twitter', 'instagram', 'facebook', 'linkedin'] %}
+
+{% set network = networks|filter(v => v in url.toString())|first %}
+
+<div class="shadow-3xl rounded-2xl p-4 w-96 max-w-full text-xs text-darkblue leading-normal">
+  <a class="flex flex-col gap-y-4" href="{{ url }}" target="_blank">
+    <div class="flex flex-row gap-x-3 items-start">
+      <div class="avatar shrink-0"><img class="w-12 h-12" src="{{ image }}" alt="{{ account }} {{ network }}"></div>
+      <div>
+        <div class="font-bold font-medium text-sm leading-normal">{{ account }}</div>
+        {{ subtitle }}
+      </div>
+      <div class="ml-auto shrink-0"><img src="/{{ _context.directory }}/dist/images/ico-{{ network }}.svg" alt="{{ network }}"></div>
+    </div>
+    {{ description }}
+  </a>
+</div>

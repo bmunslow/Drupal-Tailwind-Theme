@@ -1,0 +1,14 @@
+{% set classes = [
+  'prose',
+  invert ? 'prose-invert' : '',
+  'md:prose-lg',
+  'md:prose-p:leading-6',
+  'prose-headings:font-headers',
+  'prose-headings:font-semibold',
+  'prose-headings:tracking-tight',
+  'max-w-3xl',
+] | join(' ') | trim %}
+
+<div class="{{ classes }}">
+  {{ text }}
+</div>

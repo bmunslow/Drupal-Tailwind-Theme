@@ -1,0 +1,87 @@
+// Apply standard letter-spacing sitewide.
+body,
+input,
+select,
+textarea,
+button,
+legend,
+label {
+  @apply tracking-normal;
+}
+
+// Apply standard text-color.
+body {
+  @apply text-gray-900;
+}
+
+// Remove the top/ bottom margin from the first/ last element of a prose.
+.prose .text-formatted > :first-child {
+  @apply mt-0;
+}
+
+.prose .text-formatted > :last-child {
+  @apply mb-0;
+}
+
+.prose .text-formatted figure,
+.prose .text-formatted img {
+  @apply my-0;
+}
+
+ul.list-style-shield {
+  @apply list-none pl-2;
+  li {
+    @apply relative before:inline-block before:relative before:w-[15px] before:h-[18px] before:bg-shield before:bg-no-repeat before:-left-2 before:top-[0.15em];
+  }
+}
+
+h1 u, h2 u, h3 u, h4 u, h5 u, h6 u {
+  transition: background-size .35s ease-in;
+  @apply motion-reduce:transition-none;
+  &.active {
+    background-size: 100% 9px;
+  }
+}
+
+@layer base {
+  /* dm-sans-regular - latin */
+  @font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'DM Sans';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/dm-sans-v15-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  }
+  /* dm-sans-500 - latin */
+  @font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'DM Sans';
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/dm-sans-v15-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  }
+  /* dm-sans-700 - latin */
+  @font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'DM Sans';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/dm-sans-v15-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  }
+  /* public-sans-600 - latin */
+  @font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 600;
+    src: url('../fonts/public-sans-v15-latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  }
+  /* public-sans-700 - latin */
+  @font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/public-sans-v15-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  }
+}

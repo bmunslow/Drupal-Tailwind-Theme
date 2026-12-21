@@ -1,0 +1,21 @@
+{
+  "name": "Ortodoncia Lleida y Tarragona",
+  "short_name": "Ortodoncia Perera",
+  "icons": [
+    {
+      "src": "/themes/custom/server_theme/favicon/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/themes/custom/server_theme/favicon/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}

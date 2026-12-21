@@ -1,0 +1,91 @@
+@layer components {
+  .btn {
+    @apply flex flex-row items-center gap-x-4 rounded-lg px-6 py-3 border-2 border-midblue hover:bg-midblue-700 w-fit transition-colors duration-300;
+  }
+  .btn-primary {
+    @apply bg-midblue text-white;
+  }
+  .btn-secondary {
+    @apply text-darkblue bg-white hover:text-white;
+  }
+  .avatar {
+    @apply rounded-full;
+    padding: 2px;
+    background-image: linear-gradient(
+      45deg,
+      #ffa95f 5%,
+      #f99c4a 15%,
+      #f47838 30%,
+      #e75157 45%,
+      #d92d7a 70%,
+      #cc2a92 80%,
+      #c32e92 95%
+    );
+    box-sizing: border-box;
+    display: flex;
+    height: var(--size-avatar);
+    justify-content: center;
+    overflow: hidden;
+    img {
+      @apply rounded-full;
+      border: 3px solid #ffffff;
+    }
+  }
+}
+
+form {
+
+  @apply flex flex-col gap-y-4;
+  .form-item {
+    @apply flex flex-col gap-y-4;
+  }
+
+  .description {
+    @apply text-gray-500 text-sm;
+  }
+
+  input.button {
+    @apply btn;
+    &.button--primary {
+      @apply btn-primary;
+    }
+  }
+}
+
+.webform-submission-form {
+  @apply flex-col space-y-5 items-start justify-start p-8 border border-skyblue rounded-lg;
+
+  .form-item {
+    @apply flex flex-col space-y-2 w-full;
+  }
+
+  .form-required:after {
+    @apply mx-0.5;
+    content: "*";
+    color: #dc2323;
+  }
+
+  .form-type-checkbox {
+    @apply inline h-7;
+    input {
+      @apply h-4;
+    }
+  }
+
+  [type="tel"],
+  [type="text"],
+  [type="email"],
+  [type="password"],
+  select {
+    @apply h-14 w-full max-w-[38rem] rounded-lg border-gray-300;
+  }
+
+  .form-textarea-wrapper textarea {
+    @apply h-32 w-full max-w-[38rem] rounded-lg border border-gray-300;
+  }
+
+  .webform-actions {
+    @apply mx-auto;
+  }
+}
+

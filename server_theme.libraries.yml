@@ -1,0 +1,78 @@
+global-styling:
+  version: 1.0.5
+  css:
+    theme:
+      dist/css/style.css: {}
+
+global-scripts:
+  version: 1.0.2
+  js:
+    # General JS
+    dist/js/scripts.js: {}
+    # Search
+    dist/js/search.js: {}
+    # Toggle hide/show using button.
+    dist/js/toggler.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/once
+    - server_theme/gsap
+
+# "View more" button.
+view-more:
+  js:
+    dist/js/view-more.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/once
+
+sticky:
+  js:
+    dist/js/sticky.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - server_theme/gsap
+
+font-awesome:
+  css:
+    theme:
+      /libraries/fontawesome/css/all.min.css: {}
+
+slick:
+  remote: https://github.com/kenwheeler/slick
+  version: 1.8.1
+  license:
+    name: MIT
+    url: https://github.com/kenwheeler/slick/blob/master/LICENSE
+    gpl-compatible: true
+  js:
+    /libraries/slick-carousel/slick/slick.min.js: { minified: true }
+    dist/js/slick-carousel.js: {}
+  css:
+    theme:
+      # Lower weight, as we'd want our custom css to be able to override slick's
+      # default CSS.
+      /libraries/slick-carousel/slick/slick.css: { weight: -10 }
+      /libraries/slick-carousel/slick/slick-theme.css: { weight: -9 }
+  dependencies:
+    - core/jquery
+
+messages:
+  js:
+    dist/js/messages.js: {}
+  dependencies:
+    - core/drupal
+
+gsap:
+  remote: https://github.com/greensock/GSAP
+  version: 3.12.5
+  license:
+    name: "No charge"
+    url: https://gsap.com/community/standard-license/
+    gpl-compatible: false
+  js:
+    /libraries/gsap/dist/gsap.min.js: {}
+    /libraries/gsap/dist/ScrollTrigger.min.js: {}

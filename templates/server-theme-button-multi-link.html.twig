@@ -1,0 +1,10 @@
+{% set target = open_new_tab ? '_blank' : '_self' %}
+
+<div class="inline-block multi-button-wrapper">
+    <div class="flex flex-row gap-x-3">
+      {% if icon %}
+          <img src="/{{ _context.directory }}/dist/images/{{ icon }}" alt="">
+      {% endif %}
+      <div class="flex flex-col justify-center">{{ items }}</div>
+    </div>
+</div>

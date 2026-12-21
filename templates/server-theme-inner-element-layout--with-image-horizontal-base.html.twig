@@ -1,0 +1,112 @@
+{#
+  LAYOUT WRAPPER
+#}
+{% macro getLayoutWrapperClasses(variant, img_pos) %}
+  {% set classes = [
+    'flex flex-col-reverse',
+    img_pos == 'right' ? 'md:flex-row-reverse' : 'md:flex-row',
+    'justify-between',
+    'gap-8 md:gap-10',
+  ] %}
+  {% set variant_1 = [
+    'items-center',
+    'p-4',
+    'bg-white',
+  ] %}
+  {% set variant_2 = [
+    'items-center',
+    'py-8',
+    'px-4',
+    'md:px-20',
+    'bg-lightblue',
+    'rounded-lg',
+  ] %}
+  {% set variant_3 = [
+    'items-center',
+    'py-12',
+    'px-8',
+    'bg-darkblue',
+    'text-secondary',
+    'rounded-lg',
+  ] %}
+  {% set variant_4 = [
+  ] %}
+  {{ classes | merge(_context[variant]) | join(' ') | trim }}{% endmacro %}
+
+{#
+  IMAGE WRAPPER
+#}
+{% macro getImageWrapperClasses(variant) %}
+  {% set classes = [
+    'rounded-lg',
+    'w-full',
+  ] %}
+
+  {% set variant_1 = [
+    'md:w-1/3',
+    'md:bg-gradient-to-tr',
+    'from-transparent',
+    'via-50%',
+    'to-skyblue',
+    'relative',
+    'md:left-8',
+    'md:bottom-8',
+  ] %}
+  {% set variant_2 = [
+    'md:w-2/5',
+  ] %}
+  {% set variant_3 = [
+    'md:max-w-xs',
+  ] %}
+  {% set variant_4 = [
+    'md:w-1/3',
+  ] %}
+  {{ classes | merge(_context[variant]) | join(' ') | trim }}
+{% endmacro %}
+
+{#
+  FIGURE
+#}
+
+{% macro getFigureClasses(variant) %}
+  {% set classes = [
+    'rounded-lg',
+    'child-object-cover',
+    'w-full',
+    'relative',
+    'overflow-hidden',
+  ] %}
+
+  {% set variant_1 = [
+    'md:-left-8',
+    'md:-bottom-8',
+  ] %}
+  {% set variant_2 = [] %}
+  {% set variant_3 = [] %}
+  {% set variant_4 = [
+    'h-full'
+  ] %}
+  {{ classes | merge(_context[variant]) | join(' ') | trim }}
+{% endmacro %}
+
+{#
+  ITEMS WRAPPER
+#}
+
+{% macro getItemsWrapperClasses(variant) %}
+  {% set classes = [] %}
+
+  {% set variant_1 = [
+    'md:w-1/2'
+  ] %}
+  {% set variant_2 = [
+    'md:w-1/2'
+  ] %}
+  {% set variant_3 = [
+    'md:w-3/5'
+  ] %}
+  {% set variant_4 = [
+  ] %}
+  {{ classes | merge(_context[variant]) | join(' ') | trim }}
+{% endmacro %}
+

@@ -1,0 +1,35 @@
+@layer components {
+  .pager-button {
+    @apply block relative py-3 px-4 bg-white border border-gray-200 hover:text-gray-100 hover:bg-midblue -mr-0.5;
+  }
+}
+
+.pager__items {
+  @apply flex justify-center space-x-0 mt-10 items-center;
+}
+
+.pager__item {
+  @apply p-0;
+  a {
+    @apply pager-button;
+  }
+  &.is-active {
+    a {
+      @apply bg-midblue text-gray-100;
+    }
+    &:first-child + .pager__item--next {
+      @apply ml-2;
+    }
+  }
+}
+
+.pager__item--previous + .is-active {
+  @apply pager-button;
+  &:not(:last-child) {
+    @apply border-r-0;
+  }
+}
+
+.pager__item--ellipsis {
+  @apply hidden;
+}

@@ -1,0 +1,28 @@
+{% import '@server_theme/templates/server-theme-bg-color-base.html.twig' as bgColorBase %}
+
+{% set classes = [
+  'grid',
+  'grid-cols-1',
+  num_cols == '1' ? 'sm:grid-cols-1' : 'sm:grid-cols-2',
+  num_cols == '4' ? 'lg:grid-cols-4' : num_cols == '2' ? 'lg:grid-cols-2' : num_cols == '1' ? 'lg:grid-cols-1' : 'lg:grid-cols-3',
+  'gap-x-6',
+  'gap-y-6',
+  'md:gap-y-8',
+  'rounded-lg',
+] %}
+
+{% set bg_classes = [] %}
+
+{% if bg_color %}
+  {% set bg_classes = [
+    'px-6',
+    'py-8',
+    bgColorBase.getBgColor(bg_color),
+  ] %}
+
+{% endif %}
+
+<div class="{{ classes | merge(bg_classes) | join(' ') | trim }}">
+  {{ items }}
+</div>
+

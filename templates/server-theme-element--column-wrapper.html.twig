@@ -1,0 +1,7 @@
+{% if sticky %}
+  {{ attach_library('server_theme/sticky') }}
+{% endif %}
+
+<div class="{{ sticky ? 'server-theme-column-wrapper--sticky' : 'server-theme-column-wrapper--not-sticky' }}">
+  {{ items }}
+</div>

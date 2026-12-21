@@ -1,0 +1,16 @@
+<div class="relative w-full h-full overflow-hidden">
+
+  {% if url %}
+    <a href="{{ url }}" class="group">
+  {% endif %}
+
+    <figure class="child-object-cover aspect-cardImageBg rounded-lg overflow-hidden transition-transform group-hover:scale-110 ease-in-out duration-300">
+        {{ image }}
+    </figure>
+
+    <div class="absolute inset-x-3 bottom-3 backdrop-blur-xl bg-skyblue/30 text-white rounded-lg p-3">{{ items }}</div>
+  {% if url %}
+    </a>
+  {% endif %}
+
+</div>

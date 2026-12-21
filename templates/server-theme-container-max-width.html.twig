@@ -1,0 +1,10 @@
+{% set classes = [
+  'w-full',
+  'max-w-' ~ width,
+  is_center ? 'mx-auto' : '',
+]|join(' ')|trim
+%}
+
+<div class="{{ classes }}">
+  {{ element }}
+</div>

@@ -1,0 +1,23 @@
+{% if url %}
+  <a href="{{ url }}">
+{% endif %}
+  <div class="group flex flex-col gap-y-3 md:gap-y-5 p-6 overflow-hidden bg-secondary rounded-lg text-center text-balance items-center justify-between h-full">
+  {% if icon %}
+    <div class="rounded-full bg-skyblue p-3 w-16 h-16">{{ icon }}</div>
+  {% endif %}
+  <{{ settings.heading }} class="text-darkblue text-2xl font-medium">{{ title }}</{{ settings.heading }}>
+  {% if subtitle %}
+    {{ subtitle }}
+  {% endif %}
+  {% if url %}
+    <div class="mt-auto">
+      <div class="underline flex gap-x-2 justify-center text-darkblue">
+        {{ more_text }}
+        <img class="group-hover:animate-out group-hover:slide-out-to-right-1 fill-mode-forwards group-hover:duration-300" src="/{{ _context.directory }}/dist/images/ico-arrow-right.svg" alt="">
+      </div>
+    </div>
+  {% endif %}
+  </div>
+{% if url %}
+  </a>
+{% endif %}

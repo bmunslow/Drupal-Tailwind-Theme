@@ -1,0 +1,9 @@
+{# Get the TW background color. #}
+{% macro getBgColor(color) %}
+  {% if color == 'lightblue' %}
+    bg-lightblue
+  {% else %}
+    bg-transparent
+  {% endif %}
+{% endmacro %}
+

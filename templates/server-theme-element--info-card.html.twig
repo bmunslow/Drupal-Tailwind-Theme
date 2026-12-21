@@ -1,0 +1,15 @@
+<div class="shadow-3xl rounded-2xl p-5 max-w-xl text-xs text-darkblue text-balance leading-normal h-full min-w-80">
+  <div class="group flex flex-row gap-x-4 overflow-hidden items-center justify-start h-full">
+    {% if icon %}
+      <div class="w-16 h-16 rounded-full bg-midblue text-white text-center shrink-0 relative">
+        <i class="{{ icon }} fas fa-2x absolute inset-0 m-auto"></i>
+      </div>
+    {% endif %}
+    <div class="flex flex-col gap-y-3">
+      <{{ settings.heading }} class="text-darkblue text-lg font-medium">{{ title }}</{{ settings.heading }}>
+      {% if body %}
+        {{ body }}
+      {% endif %}
+    </div>
+  </div>
+</div>

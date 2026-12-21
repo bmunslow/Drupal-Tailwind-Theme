@@ -1,0 +1,23 @@
+{% embed '@server_theme/server-theme-carousel-base.html.twig' %}
+  {% set dots = 'true' %}
+  {% set arrows = 'true' %}
+  {% if is_featured %}
+    {% set slides_laptop = 1 %}
+    {% set slides_tablet = 1 %}
+    {% set slides_desktop = 1 %}
+  {% endif %}
+
+  {% if slides_desktop == 'auto' %}
+    {% set slides_desktop = NULL %}
+  {% endif %}
+
+  {% if slides_laptop == 'auto' %}
+    {% set slides_laptop = NULL %}
+  {% endif %}
+
+  {% if slides_tablet == 'auto' %}
+    {% set slides_tablet = NULL %}
+  {% endif %}
+
+{% endembed %}
+

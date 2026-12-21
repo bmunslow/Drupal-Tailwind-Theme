@@ -1,0 +1,26 @@
+{% macro getLogo(directory, img_classes = "w-48") %}
+  <a href="{{ path('<front>') }}" rel="home">
+    <img class="{{ img_classes }}" src="/{{ directory }}/dist/images/logo-perera.png" alt="{{ site_name }}">
+  </a>
+{% endmacro %}
+
+{% macro socialMedia(name, url, hover_color = "text-gray-100", size = "2x") %}
+  <a href="{{ url }}" target="_blank" class="hover:{{ hover_color }} block transition-all hover:scale-125 ease-in-out duration-300" rel="noopener noreferrer nofollow" itemprop="sameAs" title="{% trans %}Follow us on {{ name }}{% endtrans %}">
+    <i class="fab fa-{{ size }} fa-{{ name }}"></i>
+  </a>
+{% endmacro %}
+
+{% macro getSocialNetworks(hover_color = "text-gray-100", size = "2x") %}
+  <ul class="space-x-3">
+    <li class="inline-block">
+      {{ _self.socialMedia("facebook", "https://www.facebook.com/ortodonciaperera", hover_color, size) }}
+    </li>
+    <li class="inline-block">
+      {{ _self.socialMedia("instagram", "https://www.instagram.com/ortodonciaperera/?hl=es", hover_color, size) }}
+    </li>
+    <li class="inline-block">
+      {{ _self.socialMedia("youtube", "https://www.youtube.com/@pereraortodoncia8362", hover_color, size) }}
+    </li>
+  </ul>
+{% endmacro %}
+
